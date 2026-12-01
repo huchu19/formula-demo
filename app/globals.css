@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 7rem;
+}
+
+.katex-display {
+  margin: 0.25rem 0 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.25rem 0;
+}
+
+.katex {
+  font-size: 1.12em;
+}
+
+[data-formula]:target {
+  outline: 3px solid var(--color-teal-600);
+  outline-offset: 2px;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: white;
+  }
+  [data-formula] {
+    break-inside: avoid;
+    box-shadow: none;
+    border-color: #d4d4d8;
+  }
+  section {
+    break-inside: auto;
+  }
+  [data-formula][hidden],
+  section[hidden] {
+    display: none !important;
+  }
+}
