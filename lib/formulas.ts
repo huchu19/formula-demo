@@ -180,7 +180,7 @@ export const sections: Section[] = [
         name: "Double angle formulae",
         tex: t`\begin{gathered} \sin 2A = 2 \sin A \cos A \\ \cos 2A = \cos^2 A - \sin^2 A = 2\cos^2 A - 1 = 1 - 2\sin^2 A \\ \tan 2A = \frac{2\tan A}{1 - \tan^2 A} \end{gathered}`,
         booklet: false,
-        tip: "Not in the booklet, but you can rebuild them by putting B = A in the compound angle formulae, which are.",
+        tip: "Not in the booklet, but you can rebuild them by putting B = A in the compound angle formulae, which are in the booklet.",
       },
       {
         id: "r-formula",
